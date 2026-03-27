@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium modular kitchens and interior solutions.">
+    <meta name="author" content="Woodkraft & Solutions">
+    <title>Woodkraft & Solutions</title>
+
+    <link rel="stylesheet" href="U-shape.css">
+    <link rel="stylesheet" href="U-shape-responsive.css">
+    <!--------------- FAVICON ------------------>
+    <link rel="icon" type="image/png" href="../../Assets/Favicon/logo.png">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Archivo:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poiret+One&display=swap"
+        rel="stylesheet">
+    <!-- GOOGLE FONTS -->
+</head>
+
+<body>
+    <!-- CONSULT MODAL -->
+    <div id="consultModal">
+
+        <div class="consult-box">
+
+            <!-- LEFT SIDE IMAGE -->
+            <div class="consult-left">
+                <img src="../../Assets/Images/Others/BooknowImage.png" alt="Consultation">
+            </div>
+
+            <!-- RIGHT SIDE FORM -->
+            <div class="consult-right">
+
+                <span id="consultClose">✕</span>
+
+                <h2>Book Your Free Consultation</h2>
+
+                <form action="https://formspree.io/f/mvzbdlnl" method="POST" class="consult-form-grid">
+
+                    <!-- FULL NAME -->
+                    <input type="text" name="name" placeholder="Full Name" required>
+
+                    <!-- PHONE WITH +91 PREFIX -->
+                    <div class="phone-wrapper">
+                        <span class="country-code">
+                            🇮🇳 +91
+                        </span>
+                        <input type="tel" name="phone" maxlength="10" placeholder="Mobile Number" required>
+                    </div>
+
+                    <!-- PINCODE -->
+                    <input type="text" name="pincode" maxlength="6" placeholder="Pincode" required>
+
+                    <!-- EMAIL -->
+                    <input type="email" name="email" pattern="[a-z0-9._%+-]+@gmail\.com" placeholder="Email Address"
+                        required>
+
+                    <!-- WHATSAPP CHECKBOX -->
+                    <label class="whatsapp-consult">
+                        <input type="checkbox" name="whatsapp" checked>
+                        Yes, I would like to receive important updates and notifications on WhatsApp
+                    </label>
+
+                    <!-- DISCLAIMER -->
+                    <p class="consult-disclaimer">
+                        By proceeding, you are authorizing Woodkraft & Solutions and its suggested contractors
+                        to get in touch with you through calls, SMS, or e-mail.
+                    </p>
+
+                    <!-- SUBMIT BUTTON -->
+                    <button type="submit" class="consult-submit-btn">
+                        Submit
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <header>
+        <div id="navbar">
+            <div id="logo">
+                <a href="../../index.html" id="logo-link"
+                    style="display: flex; align-items: center; text-decoration: none;">
+                    <img src="../../Assets/Images/Logo/main logo .png" alt="Woodkraft Logo">
+                    <h1>Woodkraft & Solutions</h1>
+                </a>
+            </div>
+
+            <div id="prt-2">
+
+                <!-- LOCTION ICON -->
+                <div id="location-icon">
+                    <a href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3199653,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank">
+                        <img src="../../Assets/Icons/location.png" alt="Location">
+                    </a>
+                </div>
+
+
+                <!-- SEARCH ICON -->
+                <div id="search-icon">
+                    <img src="../../Assets/Icons/search icon.png" alt="Search">
+                </div>
+
+                <!-- BOOK A CONSULTANT BUTTON -->
+                <button id="consultBtn">
+                    Book a Consultation
+                </button>
+
+
+                <!-- HAMBURGER MENU -->
+                <div id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <!-- SEARCH OVERLAY -->
+                <div id="searchOverlay">
+                    <div class="search-overlay-content">
+                        <input type="text" id="searchInput" placeholder="Search kitchens, designs, services..." />
+                        <div id="searchResults"></div>
+                        <div id="searchClose">✕</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECOND NAVIGATION BAR -->
+        <nav id="navbar-2">
+            <ul class="menu">
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Modular Kitchen</a>
+                    <ul class="submenu">
+                        <li><a href="../Straight Kitchen/straightkitchen.html">Straight Kitchen</a></li>
+                        <li><a href="../L-shape Kitchen/L-shape Kitchen.html">L-Shaped Kitchen</a></li>
+                        <li><a href="U-shape.html">U-Shaped Kitchen</a></li>
+                        <li><a href="../C-Shape-Kitchen/C-shape.html">C-Shaped Kitchen</a></li>
+                        <li><a href="../Island Kitchen/Island.html">Island Kitchen</a></li>
+                        <li><a href="../Parallel-Kitchen/parallel.html">Parallel Kitchen</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Kitchen</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Wardrobes</a>
+                    <ul class="submenu">
+                        <li><a href="../../All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding Wardrobes</a></li>
+                        <li><a href="../../All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged Wardrobes</a></li>
+                        <li><a href="../../All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in Wardrobes</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Wardrobes</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Beds</a>
+                    <ul class="submenu">
+                        <li><a href="../../All Beds seperate page/Modern-Beds/Modern.html">Modern Beds</a></li>
+                        <li><a href="../../All Beds seperate page/Classical-Beds/classical.html">Classical Beds</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Beds</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="../../Accessories/accessories.html" id="menu-text ">Accessories</a></li>
+                <li><a href="../../Our Work/work.html" id="menu-text ">Our Work</a></li>
+                <li><a href="../../About/about.html" id="menu-text ">About Us</a></li>
+                <li><a href="tel:+919315849796" id="menu-text" class="contactBtn">Contact Us</a></li>
+            </ul>
+        </nav>
+
+
+
+
+        <!-- SIDE SLIDE NAV FOR MOBILE/TABLET -->
+        <div id="sideNav">
+            <!-- Top icons -->
+            <!-- Top cross button -->
+            <div class="sideNav-top">
+                <h1>Menu</h1>
+                <div id="sideClose">✕</div> <!-- Close button -->
+            </div>
+
+            <!-- Search input below cross -->
+            <div id="sideSearchWrapper">
+                <input type="text" id="sideSearchInput" placeholder="Search kitchens, designs, services..." />
+                <div id="sideSearchResults"></div>
+            </div>
+
+
+            <!-- Side menu items -->
+            <ul class="side-menu">
+                <li class="dropdown">
+                    <a href="#">Modular Kitchen</a>
+                    <ul class="side-submenu">
+                        <li><a href="../Straight Kitchen/straightkitchen.html">Straight Kitchen</a></li>
+                        <li><a href="../L-shape Kitchen/L-shape Kitchen.html">L-Shaped Kitchen</a></li>
+                        <li><a href="U-shape.html">U-Shaped Kitchen</a></li>
+                        <li><a href="../C-Shape-Kitchen/C-shape.html">C-Shaped Kitchen</a></li>
+                        <li><a href="../Island Kitchen/Island.html">Island Kitchen</a></li>
+                        <li><a href="../Parallel-Kitchen/parallel.html">Parallel Kitchen</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Kitchen</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Wardrobes</a>
+                    <ul class="side-submenu">
+                        <li><a href="../../All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding Wardrobes</a></li>
+                        <li><a href="../../All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged Wardrobes</a></li>
+                        <li><a href="../../All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in Wardrobes</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Wardrobes</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Beds</a>
+                    <ul class="side-submenu">
+                        <li><a href="../../All Beds seperate page/Modern-Beds/Modern.html">Modern Beds</a></li>
+                        <li><a href="../../All Beds seperate page/Classical-Beds/classical.html">Classical Beds</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Beds</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="../../Accessories/accessories.html">Accessories</a></li>
+                <li><a href="../../Our Work/work.html">Our Work</a></li>
+                <li><a href="../../About/about.html">About Us</a></li>
+                <li><a href="tel:+919315849796" id="contactBtn">Contact Us</a></li>
+            </ul>
+
+            <!-- Bottom Book a Consultant -->
+            <button id="side-consultBtn" class="open-consult">
+                Book a Consultation
+            </button>
+
+        </div>
+
+
+    </header>
+
+
+
+
+    <!-- ----------------------------------HERO IMAGE CAROUSEL---------------------------------------------------- -->
+    <!-- ================= KITCHEN HERO ================= -->
+
+    <section class="kitchen-hero">
+
+        <div class="kitchen-hero-overlay">
+            <h1>U-Shape Modular Kitchen</h1>
+            <p>Efficient U-shape modular kitchen layouts designed to maximize workspace, storage, and functionality for
+                modern homes.</p>
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT KITCHEN ================= -->
+
+    <section class="kitchen-about">
+
+        <div class="container">
+
+            <div class="about-grid">
+
+                <div class="about-image">
+                    <img src="../../Assets/Images/Kitchens/U-Shape-Kitchen/U-Shape.jpeg" alt="U-Shape Kitchen">
+                </div>
+
+                <div class="about-text">
+
+                    <h2>About U-Shape Kitchen</h2>
+
+                    <p>
+                        The U-shape modular kitchen is a highly functional layout for modern homes. It uses three
+                        connected walls to arrange the stove, sink, and refrigerator, creating an efficient workspace
+                        with maximum storage and a smooth cooking workflow.
+                    </p>
+
+                    <p>
+                        At Woodkraft & Solutions, we design U-shape modular kitchens that maximize corner and wall space
+                        while ensuring a smooth and efficient cooking workflow. This layout is perfect for medium to
+                        large kitchens, providing ample storage, organized work areas, and a practical design for modern
+                        homes.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= BENEFITS ================= -->
+    <section class="kitchen-benefits">
+
+        <div class="container">
+
+            <h2 class="section-title">Benefits of U-Shape Kitchen</h2>
+
+            <div class="benefits-grid">
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <img src="../../Assets/Icons/Additional Storage.png" alt="Maximum storage Space">
+                    </div>
+
+                    <h3>Maximum storage Space</h3>
+                    <p>Ample storage with cabinets an drawers on three sides.</p>
+
+                </div>
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <img src="../../Assets/Icons/Kitchen Triangle.png" alt="Efficient Work Triangle">
+                    </div>
+
+                    <h3>Efficient Work Triangle</h3>
+                    <p>Optimal layout between stove, sink, and fridge.</p>
+
+                </div>
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <img src="../../Assets/Icons/space Effecient.png" alt="More Countertop Workspace">
+                    </div>
+
+                    <h3>More Countertop Workspace</h3>
+                    <p>Plenty of space for food prep and cooking.</p>
+
+                </div>
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <img src="../../Assets/Icons/Great for social.png" alt="Ideal for Multiple Users">
+                    </div>
+
+                    <h3>Ideal for Multiple Users</h3>
+                    <p>Comfortable for two or more people working together.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GALLERY ================= -->
+
+    <section class="kitchen-gallery">
+
+        <div class="container">
+
+            <h2 class="section-title">U-Shape Kitchen Gallery</h2>
+
+            <div class="gallery-grid">
+
+                <img src="../../Assets/Images/Kitchens/U-Shape-Kitchen/Image U-Shape kitchen gallery1.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Kitchens/U-Shape-Kitchen/Image U-Shape kitchen gallery2.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Kitchens/U-Shape-Kitchen/Image U-Shape kitchen gallery3.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Kitchens/U-Shape-Kitchen/Image U-Shape kitchen gallery4.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Kitchens/U-Shape-Kitchen/Image U-Shape kitchen gallery5.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Kitchens/U-Shape-Kitchen/Image U-Shape kitchen gallery6.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Kitchens/U-Shape-Kitchen/Image U-Shape kitchen gallery7.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Kitchens/U-Shape-Kitchen/Image U-Shape kitchen gallery8.jpg"
+                    alt="Woodkraft & Solutions">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MATERIALS ================= -->
+    <section class="expertise-showcase">
+
+        <div class="expertise-left">
+            <h2>Kitchen<br>Components</h2>
+            <p>Explore essential kitchen units and premium materials designed for functionality, durability, and modern
+                style.</p>
+
+            <div class="expertise-toggle">
+                <button class="toggle-btn active" data-type="units">Units</button>
+                <button class="toggle-btn" data-type="materials">Materials</button>
+            </div>
+
+            <!-- MOVE ARROWS HERE -->
+            <div class="left-side-arrows">
+                <button class="scroll-arrow left-arrow">&#10094;</button>
+                <button class="scroll-arrow right-arrow">&#10095;</button>
+            </div>
+        </div>
+
+        <div class="expertise-right">
+            <div class="slider-viewport">
+                <div class="slider-track" id="expertiseTrack">
+                    <!-- JS will insert cards -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="kitchen-cta">
+
+        <h2>Need a Custom Modular Kitchen?</h2>
+
+        <p>Get a free consultation with our kitchen design experts.</p>
+
+        <button class="cta-btn"><a href="../../Custom-Button/custom-btn.html">Book Free Consultation</a></button>
+
+    </section>
+
+
+    <!-- --------------------------FIND STORE SECTION------------------------------ -->
+    <section class="find-store-section">
+        <!-- <div class="find-store-bg"></div> -->
+        <div class="find-store-bg">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2919.1872933422196!2d77.31739037482633!3d30.176221274857454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390efb79c33a7e57%3A0x18efccb45751cca8!2sWoodkraft%20%26%20Solutions!5e1!3m2!1sen!2sin!4v1773146236965!5m2!1sen!2sin"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+        <div class="find-store-overlay"></div>
+        <div class="find-store-content">
+            <div class="find-store-texts">
+                <h1>Visit Our Store</h1>
+                <p>Visit us, We'd love to see you in our store</p>
+                <div class="find-store-btns">
+                    <a href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3173904,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D"
+                        class="find-btn active" target="_blank">Find a Store</a>
+                    <button class="open-consult find-btn transparent">
+                        Book Consultation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- FAQ SECTION START -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="faq-heading">Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is a U-shape modular kitchen?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    A U-shape modular kitchen is a layout where cabinets, appliances, and storage units are arranged
+                    along three connected walls forming a "U". This design provides maximum workspace and creates an
+                    efficient cooking area with easy access to all kitchen zones.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Is a U-shape kitchen suitable for small spaces?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    U-shape kitchens are generally ideal for medium to large spaces because they use three walls for
+                    cabinets and countertops. However, with proper design planning, they can also be adapted for compact
+                    kitchens to maximize storage and workspace.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can a U-shape kitchen include a breakfast counter?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, if there is enough space, a breakfast counter or peninsula can be added to a U-shape kitchen.
+                    This creates a comfortable dining area while also adding extra workspace and storage.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What materials are commonly used in U-shape modular kitchens?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    U-shape modular kitchens are commonly built using materials such as plywood, MDF, laminates, acrylic
+                    finishes, and premium hardware to ensure durability, functionality, and a modern appearance.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What are the advantages of a U-shape kitchen layout?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    A U-shape kitchen offers maximum storage, large countertop workspace, and an efficient work triangle
+                    between the sink, stove, and refrigerator, making cooking easier and more organized.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can the design be customized according to my kitchen size?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, U-shape modular kitchens can be fully customized based on your available space, storage
+                    requirements, and preferred design style to ensure a functional and comfortable kitchen layout.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How long does it take to install a U-shape modular kitchen?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Installation time depends on the design complexity and materials used, but most U-shape modular
+                    kitchens are installed within 2–4 weeks after the design is finalized.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Does a U-shape kitchen provide enough storage?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, U-shape kitchens provide excellent storage because cabinets, drawers, and corner units are
+                    installed along three walls, maximizing the available kitchen space.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Do you provide U-shape modular kitchen designs?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, Woodkraft & Solutions provides customized U-shape modular kitchen designs with premium
+                    materials, modern finishes, and professional installation tailored to your kitchen space.
+                </div>
+            </div>
+
+            <div class="faq-contact-line">
+                Didn't find the answer you were looking for?
+                <a href="tel:+919315849796" id="contactBtn" >Contact Us</a>
+            </div>
+
+        </div>
+    </section>
+    <!-- FAQ SECTION END -->
+
+
+
+
+    <!-- FOOTER START -->
+    <footer class="main-footer">
+
+        <div class="footer-top">
+
+            <!-- Logo + About -->
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    <a href="../../index.html" class="footer-logo-link">
+                        <img src="../../Assets/Images/Logo/main logo .png" alt="Woodkraft Logo">
+                        <h1>Woodkraft & Solutions</h1>
+                    </a>
+                </div>
+
+                <p class="footer-description">
+                    We design and deliver premium modular kitchens, wardrobes, and interior solutions crafted for modern
+                    living.
+                </p>
+
+                <div class="social-section">
+                    <h4 class="social-heading">Connect With Us</h4>
+
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/woodkraftandsolutions/">
+                            <img src="../../Assets/Icons/Instagram.png" alt="Instagram">
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61586178510802">
+                            <img src="../../Assets/Icons/Facebook.png" alt="Facebook">
+                        </a>
+                        <!-- <a href="#">
+                            <img src="../../Assets/Icons/location.png" alt="Location">
+                        </a> -->
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Links -->
+            <div class="footer-links">
+
+                <div class="footer-column">
+                    <h4>Modular Kitchen</h4>
+                    <a href="../Straight Kitchen/straightkitchen.html">Straight Kitchen</a>
+                    <a href="../L-shape Kitchen/L-shape Kitchen.html">L-Shape Kitchen</a>
+                    <a href="U-shape.html">U-Shape Kitchen</a>
+                    <a href="../C-Shape-Kitchen/C-shape.html">C-Shape Kitchen</a>
+                    <a href="../Island Kitchen/Island.html">Island</a>
+                    <a href="../Parallel-Kitchen/parallel.html">Parallel</a>
+                    <a href="../../Custom-Button/custom-btn.html">Custom Kitchen</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Wardrobes</h4>
+                    <a href="../../All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding Wardrobes</a>
+                    <a href="../../All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged Wardrobes</a>
+                    <a href="../../All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in Wardrobes</a>
+                    <a href="../../Custom-Button/custom-btn.html">Custom Wardrobes</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Beds</h4>
+                    <a href="../../All Beds seperate page/Modern-Beds/Modern.html">Modern Beds</a>
+                    <a href="../../All Beds seperate page/Classical-Beds/classical.html">Classical Beds</a>
+                    <a href="../../Custom-Button/custom-btn.html">Custom Beds</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Accessories</h4>
+                    <a href="../../Accessories/accessories.html">Accessories</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Our Work</h4>
+                    <a href="../../Our Work/work.html">Our Work</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <a href="../../About/about.html">About Us</a> 
+                    <a href="tel:+919315849796" id="contactBtn" >Contact Us</a>
+                    <a
+                        href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3173904,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D">Find
+                        a Store</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Footer -->
+        <div class="footer-bottom">
+            <p>© 2026 Woodkraft & Solutions. All rights reserved.</p>
+            <div class="footer-policy">
+                <a href="../../Privacy Policy/privacy.html">Privacy Policy</a>
+                <a href="../../Term and Services/term.html">Terms of Service</a>
+            </div>
+        </div>
+
+    </footer>
+    <!-- FOOTER END -->
+
+
+
+    <script src="U-shape.js"></script>
+</body>
+
+</html>

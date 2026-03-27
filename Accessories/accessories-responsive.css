@@ -1,0 +1,435 @@
+/*------------------------ NAV BAR SECTION----------------------- */
+/* ---------------- HAMBURGER ---------------- */
+#hamburger {
+    display: none;
+    /* hide on desktop */
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25px;
+    height: 20px;
+    cursor: pointer;
+    z-index: 1001;
+
+}
+
+#hamburger span {
+    display: block;
+    height: 3px;
+    /* width: 120%; */
+    background: #232426;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+
+/* Staggered widths */
+#hamburger span:nth-child(1) {
+    width: 100%;
+    /* top line */
+}
+
+#hamburger span:nth-child(2) {
+    width: 70%;
+    /* middle line */
+    margin-left: auto;
+    /* align to right */
+}
+
+#hamburger span:nth-child(3) {
+    width: 50%;
+    /* bottom line */
+    margin-left: auto;
+    /* align to right */
+}
+
+
+/* ---------------- SIDE NAV ---------------- */
+#sideNav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    height: 100vh;
+    background: #ffffff;
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.2);
+    transition: right 0.4s ease;
+    z-index: 1000;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow-y: auto;
+}
+
+#sideNav.active {
+    right: 0;
+}
+
+/* ---------------- SIDE NAV TOP ---------------- */
+.sideNav-top {
+    display: flex;
+    justify-content: space-between;
+    /* push cross to right */
+    align-items: center;
+    margin-bottom: 3px;
+    /* space below cross */
+}
+
+.sideNav-top h1 {
+    font-size: 50px;
+    font-family: "Archivo", sans-serif;
+    background: linear-gradient(106deg, #bf2c2c 11.4%, #000000 85.16%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Archivo", sans-serif;
+}
+
+/* Cross button (top-right) */
+#sideClose {
+    font-size: 28px;
+    cursor: pointer;
+    color: #232426;
+    transition: 0.3s;
+}
+
+#sideClose:hover {
+    color: #bf2c2c;
+}
+
+/* ---------------- SIDE MENU ---------------- */
+.side-menu {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex-grow: 1;
+    /* fill space between top icons and bottom button */
+}
+
+.side-menu li {
+    position: relative;
+}
+
+.side-menu li a {
+    text-decoration: none;
+    color: #232426;
+    font-weight: 600;
+    padding: 12px 10px;
+    display: block;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.side-menu li a:hover {
+    background: #f5f5f5;
+}
+
+/* Side submenu dropdowns */
+.side-submenu {
+    /* list-style: none;
+    display: none;
+    flex-direction: column;
+    padding-left: 10px; */
+
+    list-style: none;
+    max-height: 0;
+    /* collapsed by default */
+    overflow: hidden;
+    flex-direction: column;
+    padding-left: 10px;
+    transition: max-height 0.35s ease, padding 0.35s ease;
+
+}
+
+.side-submenu li a {
+    padding: 8px 10px;
+    font-weight: 500;
+    color: #555;
+}
+
+.side-menu li.active>.side-submenu {
+    display: flex;
+    max-height: 500px;
+    /* large enough to fit all items */
+    /* optional: add some padding for smooth spacing */
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+
+.side-menu li a:hover {
+    color: #bf2c2c;
+    text-decoration-color: #bf2c2c;
+}
+
+/* ------------------------------- SIDE CONSULTANT BUTTON ------------------------------ */
+#side-consultBtn {
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(135deg, #590000, #bd0000);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: auto;
+    /* pushes button to the bottom */
+    font-size: 18px;
+    font-family: "Archivo", sans-serif;
+}
+
+#side-consultBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px #5900004b;
+}
+
+/* ------------------------------- SIDE SEARCH WRAPPER------------------------------ */
+
+#sideSearchWrapper {
+    width: 100%;
+    margin-bottom: 2px;
+    /* space between search and menu */
+    position: relative;
+    z-index: 10;
+}
+
+#sideSearchWrapper input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    outline: none;
+}
+
+#sideSearchWrapper input:focus {
+    border-color: #bf2c2c;
+    box-shadow: 0 0 6px rgba(191, 44, 44, 0.3);
+}
+
+#sideSearchResults {
+    position: absolute;
+    /* overlap */
+    top: 110%;
+    /* slightly below input */
+    left: 0;
+    width: 100%;
+    max-height: 200px;
+    /* scrollable */
+    overflow-y: auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+#sideSearchResults div {
+    padding: 10px 14px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+#sideSearchResults div:hover {
+    background: #f5f5f5;
+}
+
+
+
+
+/* ---------------- MEDIA QUERIES ONLY NAVBAR ---------------- */
+@media (max-width: 1024px) {
+
+    #navbar #prt-2 #location-icon {
+        display: none;
+    }
+
+    #hamburger {
+        display: flex;
+    }
+
+    .kitchen-hero {
+        margin-top: 70px;
+        height: 30vh;
+        padding: 25px 30px;
+    }
+
+    .kitchen-hero-overlay h1 {
+        font-size: 40px;
+    }
+
+    .kitchen-hero-overlay p {
+        font-size: 12px;
+    }
+
+    #navbar {
+        padding: 15px 25px;
+    }
+
+    #logo a h1 {
+        /* font-size: 15px; */
+        font-size: 17px;
+    }
+
+    #logo img {
+        /* height: 30px; */
+        height: 40px;
+    }
+
+    #navbar-2,
+    #prt-2>#consultBtn,
+    #prt-2>#search-icon,
+    #prt-2>#location-icon {
+        display: none;
+    }
+
+    /*----------------CONSULT BOX------------------------------- */
+    .consult-box {
+        width: 90%;
+        max-width: 855px;
+        height: 350px;
+    }
+
+    .consult-left {
+        width: 50%;
+    }
+
+    .consult-right {
+        padding: 70px 35px;
+    }
+
+    .consult-right h2 {
+        font-size: 15px;
+    }
+
+    .consult-form-grid {
+        gap: 10px;
+    }
+
+    .phone-wrapper {
+        border-radius: 3px;
+        overflow: hidden;
+    }
+
+    .consult-form-grid input {
+        padding: 5px 4px;
+        border-radius: 3px;
+        font-size: 7px;
+    }
+
+    .country-code {
+        font-size: 9px;
+    }
+
+    .whatsapp-consult {
+        font-size: 6px;
+    }
+
+    .consult-disclaimer {
+        font-size: 5px;
+    }
+
+    .consult-submit-btn {
+        font-size: 12px;
+        padding: 8px;
+        font-weight: 800;
+    }
+
+    /* Hide search overlay */
+    #searchOverlay {
+        display: none !important;
+    }
+
+
+}
+
+/*------------------------ NAV BAR SECTION----------------------- */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .parent {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .parent {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .card img {
+        height: 160px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .parent {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 200px;
+    }
+}
+
+/*-------------------FIND STORE SECTION -----------------------------*/
+@media (max-width: 1024px) {
+    .find-store-section {
+        min-height: 300px;
+    }
+
+    .find-store-content {
+        padding: 48px 40px;
+    }
+
+    .find-store-texts h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.2rem;
+    }
+
+    .find-store-texts p {
+        font-size: 10px;
+    }
+
+    .find-btn {
+        font-size: 10px;
+        padding: 10px 12px;
+    }
+}
+
+/*-------------------FIND STORE SECTION -----------------------------*/
+
+/* Desktop styles: pointer disabled */
+@media (min-width: 768px) {
+    #contactBtn {
+        pointer-events: none;
+        /* disables click */
+        cursor: default;
+        /* normal cursor, no hand */
+        opacity: 0.7;
+        /* optional, looks disabled */
+    }
+}
+
+/* Mobile styles: pointer enabled */
+@media (max-width: 767px) {
+    #contactBtn {
+        pointer-events: auto;
+        /* enables click */
+        cursor: pointer;
+        /* hand pointer */
+        opacity: 1;
+    }
+}
+
+
+/* Example mobile-only pointer */
+@media (min-width: 768px) {
+    .contactBtn {
+        pointer-events: none;
+        cursor: default;
+        opacity: 0.7;
+    }
+}

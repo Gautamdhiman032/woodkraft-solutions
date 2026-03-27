@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium modular kitchens and interior solutions.">
+    <meta name="author" content="Woodkraft & Solutions">
+    <title>Woodkraft & Solutions</title>
+
+    <link rel="stylesheet" href="term.css">
+    <link rel="stylesheet" href="term-responsive.css">
+    <!--------------- FAVICON ------------------>
+    <link rel="icon" type="image/png" href="../Assets/Favicon/logo.png">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Archivo:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poiret+One&display=swap"
+        rel="stylesheet">
+    <!-- GOOGLE FONTS -->
+</head>
+
+<body>
+    <!-- CONSULT MODAL -->
+    <div id="consultModal">
+
+        <div class="consult-box">
+
+            <!-- LEFT SIDE IMAGE -->
+            <div class="consult-left">
+                <img src="../Assets/Images/Others/BooknowImage.png" alt="Consultation">
+            </div>
+
+            <!-- RIGHT SIDE FORM -->
+            <div class="consult-right">
+
+                <span id="consultClose">✕</span>
+
+                <h2>Book Your Free Consultation</h2>
+
+                <form action="https://formspree.io/f/mvzbdlnl" method="POST" class="consult-form-grid">
+
+                    <!-- FULL NAME -->
+                    <input type="text" name="name" placeholder="Full Name" required>
+
+                    <!-- PHONE WITH +91 PREFIX -->
+                    <div class="phone-wrapper">
+                        <span class="country-code">
+                            🇮🇳 +91
+                        </span>
+                        <input type="tel" name="phone" maxlength="10" placeholder="Mobile Number" required>
+                    </div>
+
+                    <!-- PINCODE -->
+                    <input type="text" name="pincode" maxlength="6" placeholder="Pincode" required>
+
+                    <!-- EMAIL -->
+                    <input type="email" name="email" pattern="[a-z0-9._%+-]+@gmail\.com" placeholder="Email Address"
+                        required>
+
+                    <!-- WHATSAPP CHECKBOX -->
+                    <label class="whatsapp-consult">
+                        <input type="checkbox" name="whatsapp" checked>
+                        Yes, I would like to receive important updates and notifications on WhatsApp
+                    </label>
+
+                    <!-- DISCLAIMER -->
+                    <p class="consult-disclaimer">
+                        By proceeding, you are authorizing Woodkraft & Solutions and its suggested contractors
+                        to get in touch with you through calls, SMS, or e-mail.
+                    </p>
+
+                    <!-- SUBMIT BUTTON -->
+                    <button type="submit" class="consult-submit-btn">
+                        Submit
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <header>
+        <div id="navbar">
+            <div id="logo">
+                <a href="../index.html" id="logo-link"
+                    style="display: flex; align-items: center; text-decoration: none;">
+                    <img src="../Assets/Images/Logo/main logo .png" alt="Woodkraft Logo">
+                    <h1>Woodkraft & Solutions</h1>
+                </a>
+            </div>
+
+            <div id="prt-2">
+
+                <!-- LOCTION ICON -->
+                <div id="location-icon">
+                    <a href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3199653,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank">
+                        <img src="../Assets/Icons/location.png" alt="Location">
+                    </a>
+                </div>
+
+
+                <!-- SEARCH ICON -->
+                <div id="search-icon">
+                    <img src="../Assets/Icons/search icon.png" alt="Search">
+                </div>
+
+                <!-- BOOK A CONSULTANT BUTTON -->
+                <button id="consultBtn">
+                    Book a Consultation
+                </button>
+
+
+                <!-- HAMBURGER MENU -->
+                <div id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <!-- SEARCH OVERLAY -->
+                <div id="searchOverlay">
+                    <div class="search-overlay-content">
+                        <input type="text" id="searchInput" placeholder="Search kitchens, designs, services..." />
+                        <div id="searchResults"></div>
+                        <div id="searchClose">✕</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECOND NAVIGATION BAR -->
+        <nav id="navbar-2">
+            <ul class="menu">
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Modular Kitchen</a>
+                    <ul class="submenu">
+                        <li><a href="../All kitchen seperate page/Straight Kitchen/straightkitchen.html">Straight
+                                Kitchen</a></li>
+                        <li><a href="../All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">L-Shaped
+                                Kitchen</a></li>
+                        <li><a href="../All kitchen seperate page/U-Shape Kitchen/U-shape.html">U-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="../All kitchen seperate page/C-Shape-Kitchen/C-shape.html">C-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="../All kitchen seperate page/Island Kitchen/Island.html">Island Kitchen</a></li>
+                        <li><a href="../All kitchen seperate page/Parallel-Kitchen/parallel.html">Parallel
+                                Kitchen</a></li>
+                        <li><a href="../Custom-Button/custom-btn.html">Custom Kitchen</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Wardrobes</a>
+                    <ul class="submenu">
+                        <li><a href="../All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding
+                                Wardrobes</a></li>
+                        <li><a href="../All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged
+                                Wardrobes</a></li>
+                        <li><a href="../All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in
+                                Wardrobes</a></li>
+                        <li><a href="../Custom-Button/custom-btn.html">Custom Wardrobes</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Beds</a>
+                    <ul class="submenu">
+                        <li><a href="../All Beds seperate page/Modern-Beds/Modern.html">Modern Beds</a></li>
+                        <li><a href="../All Beds seperate page/Classical-Beds/classical.html">Classical Beds</a></li>
+                        <li><a href="../Custom-Button/custom-btn.html">Custom Beds</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="../Accessories/accessories.html" id="menu-text ">Accessories</a></li>
+                <li><a href="../Our Work/work.html" id="menu-text ">Our Work</a></li>
+                <li><a href="../About/about.html" id="menu-text ">About Us</a></li>
+                <li><a href="tel:+919315849796" id="menu-text" class="contactBtn">Contact Us</a></li>
+            </ul>
+        </nav>
+
+
+
+
+        <!-- SIDE SLIDE NAV FOR MOBILE/TABLET -->
+        <div id="sideNav">
+            <!-- Top icons -->
+            <!-- Top cross button -->
+            <div class="sideNav-top">
+                <h1>Menu</h1>
+                <div id="sideClose">✕</div> <!-- Close button -->
+            </div>
+
+            <!-- Search input below cross -->
+            <div id="sideSearchWrapper">
+                <input type="text" id="sideSearchInput" placeholder="Search kitchens, designs, services..." />
+                <div id="sideSearchResults"></div>
+            </div>
+
+
+            <!-- Side menu items -->
+            <ul class="side-menu">
+                <li class="dropdown">
+                    <a href="#">Modular Kitchen</a>
+                    <ul class="side-submenu">
+                        <li><a href="../All kitchen seperate page/Straight Kitchen/straightkitchen.html">Straight
+                                Kitchen</a></li>
+                        <li><a href="../All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">L-Shaped
+                                Kitchen</a></li>
+                        <li><a href="../All kitchen seperate page/U-Shape Kitchen/U-shape.html">U-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="../All kitchen seperate page/C-Shape-Kitchen/C-shape.html">C-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="../All kitchen seperate page/Island Kitchen/Island.html">Island Kitchen</a></li>
+                        <li><a href="../All kitchen seperate page/Parallel-Kitchen/parallel.html">Parallel
+                                Kitchen</a></li>
+                        <li><a href="../Custom-Button/custom-btn.html">Custom Kitchen</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Wardrobes</a>
+                    <ul class="side-submenu">
+                        <li><a href="../All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding
+                                Wardrobes</a></li>
+                        <li><a href="../All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged
+                                Wardrobes</a></li>
+                        <li><a href="../All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in
+                                Wardrobes</a></li>
+                        <li><a href="../Custom-Button/custom-btn.html">Custom Wardrobes</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Beds</a>
+                    <ul class="side-submenu">
+                        <li><a href="../All Beds seperate page/Modern-Beds/Modern.html">Modern Beds</a></li>
+                        <li><a href="../All Beds seperate page/Classical-Beds/classical.html">Classical Beds</a></li>
+                        <li><a href="../Custom-Button/custom-btn.html">Custom Beds</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="../Accessories/accessories.html">Accessories</a></li>
+                <li><a href="../Our Work/work.html">Our Work</a></li>
+                <li><a href="../About/about.html">About Us</a></li>
+                <li><a href="tel:+919315849796" id="contactBtn">Contact Us</a></li>
+            </ul>
+
+            <!-- Bottom Book a Consultant -->
+            <button id="side-consultBtn" class="open-consult">
+                Book a Consultation
+            </button>
+
+        </div>
+
+
+    </header>
+
+    <!-- ================= KITCHEN HERO ================= -->
+
+    <section class="kitchen-hero">
+
+        <div class="kitchen-hero-overlay">
+            <p class="hero-para">Support</p>
+            <h1>Terms of Service</h1>
+            <p>Built on trust. Designed with precision.</p>
+        </div>
+    </section>
+
+
+    <section class="kitchen-benefits">
+        <div class="container">
+
+            <h2 class="section-title">Terms of Service</h2>
+
+            <p class="section-title-second">
+                These Terms of Service govern your access to and use of the Woodkraft & Solutions website and services.
+                Woodkraft & Solutions is engaged in the design and manufacturing of modular kitchens and customized
+                furniture solutions, including wardrobes, beds, and other interior products. By accessing, browsing, or
+                using our website, you agree to comply with and be bound by these terms. If you do not agree with any
+                part of these terms, you are advised not to use our website or services. We reserve the right to update
+                or modify these terms at any time without prior notice, and continued use of the website constitutes
+                your acceptance of such changes.
+            </p>
+
+            <p>&nbsp;</p>
+
+            <p class="section-title-second">
+                Woodkraft & Solutions specializes in delivering modern, functional, and aesthetically designed interior
+                solutions tailored to each client’s requirements. All content available on this website, including text,
+                images, design layouts, and graphics, is the intellectual property of Woodkraft & Solutions and is
+                protected under applicable copyright and trademark laws. Unauthorized use, reproduction, or distribution
+                of any content without prior written permission is strictly prohibited.
+            </p>
+
+            <p>&nbsp;</p>
+
+            <p class="section-title-second">
+                By using our website, you agree to provide accurate, complete, and up-to-date information when
+                submitting inquiries, forms, or service requests. Any misuse of the website, including submission of
+                false information, unauthorized access attempts, or interference with website functionality, is strictly
+                prohibited and may lead to appropriate legal action.
+            </p>
+
+            <p>&nbsp;</p>
+
+            <p class="section-title-second">
+                All project-related details, including pricing, timelines, and scope of work, are determined based on
+                specific project requirements, site conditions, customization preferences, and material availability.
+                While we strive to maintain committed timelines and deliver high-quality craftsmanship, certain delays
+                may occur due to unforeseen circumstances beyond our control. We ensure transparent communication
+                throughout the project process.
+            </p>
+
+            <p>&nbsp;</p>
+
+            <p class="section-title-second">
+                Payments for services must be made as per the mutually agreed terms between the client and Woodkraft &
+                Solutions. Any delay in payment may result in a pause or delay in project execution. Refunds, if
+                applicable, will be considered based on the stage of the project and mutual agreement. All financial
+                dealings are subject to the terms discussed during project finalization.
+            </p>
+
+            <p>&nbsp;</p>
+
+            <p class="section-title-second">
+                We strive to ensure that all information on this website is accurate and up to date. However, Woodkraft
+                & Solutions does not guarantee the completeness or reliability of any content. The website and its
+                services are provided on an “as is” basis without warranties of any kind. We shall not be held
+                responsible for any errors, omissions, or inaccuracies.
+            </p>
+
+            <p>&nbsp;</p>
+
+            <p class="section-title-second">
+                Our website may contain links to third-party websites for user convenience. Woodkraft & Solutions does
+                not control or take responsibility for the content, policies, or practices of such external websites.
+                Users are advised to review their respective terms and policies before engaging with them.
+            </p>
+
+            <p>&nbsp;</p>
+
+            <p class="section-title-second">
+                To the fullest extent permitted by law, Woodkraft & Solutions shall not be liable for any direct,
+                indirect, incidental, or consequential damages arising from the use of, or inability to use, our website
+                or services, including but not limited to financial loss, data loss, or business interruption.
+            </p>
+
+            <p>&nbsp;</p>
+
+            <p class="section-title-second">
+                If you have any questions or require further clarification regarding these Terms of Service, please
+                contact Woodkraft & Solutions at
+                <a href="mailto:woodkraft555@gmail.com">Email</a> or
+                <a href="tel:+919315849796" id="contactBtn">Call Us</a>. By continuing to use our website, you
+                acknowledge that you have read, understood, and agreed to these terms.
+            </p>
+
+        </div>
+    </section>
+
+
+
+
+    <!-- FOOTER START -->
+    <footer class="main-footer">
+
+        <div class="footer-top">
+
+            <!-- Logo + About -->
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    <a href="../index.html" class="footer-logo-link">
+                        <img src="../Assets/Images/Logo/main logo .png" alt="Woodkraft Logo">
+                        <h1>Woodkraft & Solutions</h1>
+                    </a>
+                </div>
+
+                <p class="footer-description">
+                    We design and deliver premium modular kitchens, wardrobes, and interior solutions crafted for modern
+                    living.
+                </p>
+
+                <div class="social-section">
+                    <h4 class="social-heading">Connect With Us</h4>
+
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/woodkraftandsolutions/">
+                            <img src="../Assets/Icons/Instagram.png" alt="Instagram">
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61586178510802#">
+                            <img src="../Assets/Icons/Facebook.png" alt="Facebook">
+                        </a>
+                        <!-- <a href="#">
+                            <img src="../../Assets/Icons/location.png" alt="Location">
+                        </a> -->
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Links -->
+            <div class="footer-links">
+
+                <div class="footer-column">
+                    <h4>Modular Kitchen</h4>
+                    <a href="../All kitchen seperate page/Straight Kitchen/straightkitchen.html">Straight Kitchen</a>
+                    <a href="../All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">L-Shape Kitchen</a>
+                    <a href="../All kitchen seperate page/U-Shape Kitchen/U-shape.html">U-Shape Kitchen</a>
+                    <a href="../All kitchen seperate page/C-Shape-Kitchen/C-shape.html">C-Shape Kitchen</a>
+                    <a href="../All kitchen seperate page/Island Kitchen/Island.html">Island</a>
+                    <a href="../All kitchen seperate page/Parallel-Kitchen/parallel.html">Parallel</a>
+                    <a href="../Custom-Button/custom-btn.html">Custom Kitchen</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Wardrobes</h4>
+                    <a href="../All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding Wardrobes</a>
+                    <a href="../All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged Wardrobes</a>
+                    <a href="../All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in Wardrobes</a>
+                    <a href="../Custom-Button/custom-btn.html">Custom Wardrobes</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Beds</h4>
+                    <a href="../All Beds seperate page/Modern-Beds/Modern.html">Modern Beds</a>
+                    <a href="../All Beds seperate page/Classical-Beds/classical.html">Classical Beds</a>
+                    <a href="../Custom-Button/custom-btn.html">Custom Beds</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Accessories</h4>
+                    <a href="../Accessories/accessories.html">Accessories</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Our Work</h4>
+                    <a href="../Our Work/work.html">Our Work</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <a href="../About/about.html">About Us</a>
+                    <a href="tel:+919315849796" id="contactBtn">Contact Us</a>
+                    <a
+                        href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3173904,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D">Find
+                        a Store</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Footer -->
+        <div class="footer-bottom">
+            <p>© 2026 Woodkraft & Solutions. All rights reserved.</p>
+            <div class="footer-policy">
+                <a href="../Privacy Policy/privacy.html">Privacy Policy</a>
+                <a href="term.html">Terms of Service</a>
+            </div>
+        </div>
+
+    </footer>
+    <!-- FOOTER END -->
+
+
+
+    <script src="term.js"></script>
+</body>
+
+</html>

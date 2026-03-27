@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium modular kitchens and interior solutions.">
+    <meta name="author" content="Woodkraft & Solutions">
+    <title>Woodkraft & Solutions</title>
+
+    <link rel="stylesheet" href="classical.css">
+    <link rel="stylesheet" href="classical-responsive.css">
+    <!--------------- FAVICON ------------------>
+    <link rel="icon" type="image/png" href="../../Assets/Favicon/logo.png">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Archivo:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poiret+One&display=swap"
+        rel="stylesheet">
+    <!-- GOOGLE FONTS -->
+</head>
+
+<body>
+    <!-- CONSULT MODAL -->
+    <div id="consultModal">
+
+        <div class="consult-box">
+
+            <!-- LEFT SIDE IMAGE -->
+            <div class="consult-left">
+                <img src="../../Assets/Images/Others/BooknowImage.png" alt="Consultation">
+            </div>
+
+            <!-- RIGHT SIDE FORM -->
+            <div class="consult-right">
+
+                <span id="consultClose">✕</span>
+
+                <h2>Book Your Free Consultation</h2>
+
+                <form action="https://formspree.io/f/mvzbdlnl" method="POST" class="consult-form-grid">
+
+                    <!-- FULL NAME -->
+                    <input type="text" name="name" placeholder="Full Name" required>
+
+                    <!-- PHONE WITH +91 PREFIX -->
+                    <div class="phone-wrapper">
+                        <span class="country-code">
+                            🇮🇳 +91
+                        </span>
+                        <input type="tel" name="phone" maxlength="10" placeholder="Mobile Number" required>
+                    </div>
+
+                    <!-- PINCODE -->
+                    <input type="text" name="pincode" maxlength="6" placeholder="Pincode" required>
+
+                    <!-- EMAIL -->
+                    <input type="email" name="email" pattern="[a-z0-9._%+-]+@gmail\.com" placeholder="Email Address"
+                        required>
+
+                    <!-- WHATSAPP CHECKBOX -->
+                    <label class="whatsapp-consult">
+                        <input type="checkbox" name="whatsapp" checked>
+                        Yes, I would like to receive important updates and notifications on WhatsApp
+                    </label>
+
+                    <!-- DISCLAIMER -->
+                    <p class="consult-disclaimer">
+                        By proceeding, you are authorizing Woodkraft & Solutions and its suggested contractors
+                        to get in touch with you through calls, SMS, or e-mail.
+                    </p>
+
+                    <!-- SUBMIT BUTTON -->
+                    <button type="submit" class="consult-submit-btn">
+                        Submit
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <header>
+        <div id="navbar">
+            <div id="logo">
+                <a href="../../index.html" id="logo-link"
+                    style="display: flex; align-items: center; text-decoration: none;">
+                    <img src="../../Assets/Images/Logo/main logo .png" alt="Woodkraft Logo">
+                    <h1>Woodkraft & Solutions</h1>
+                </a>
+            </div>
+
+            <div id="prt-2">
+
+                <!-- LOCTION ICON -->
+                <div id="location-icon">
+                    <a href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3199653,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank">
+                        <img src="../../Assets/Icons/location.png" alt="Location">
+                    </a>
+                </div>
+
+
+                <!-- SEARCH ICON -->
+                <div id="search-icon">
+                    <img src="../../Assets/Icons/search icon.png" alt="Search">
+                </div>
+
+                <!-- BOOK A CONSULTANT BUTTON -->
+                <button id="consultBtn">
+                    Book a Consultation
+                </button>
+
+
+                <!-- HAMBURGER MENU -->
+                <div id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <!-- SEARCH OVERLAY -->
+                <div id="searchOverlay">
+                    <div class="search-overlay-content">
+                        <input type="text" id="searchInput" placeholder="Search kitchens, designs, services..." />
+                        <div id="searchResults"></div>
+                        <div id="searchClose">✕</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECOND NAVIGATION BAR -->
+        <nav id="navbar-2">
+            <ul class="menu">
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Modular Kitchen</a>
+                    <ul class="submenu">
+                        <li><a href="../../All kitchen seperate page/Straight Kitchen/straightkitchen.html">Straight
+                                Kitchen</a></li>
+                        <li><a href="../../All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">L-Shaped
+                                Kitchen</a></li>
+                        <li><a href="../../All kitchen seperate page/U-Shape Kitchen/U-shape.html">U-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="../../All kitchen seperate page/C-Shape-Kitchen/C-shape.html">C-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="../../All kitchen seperate page/Island Kitchen/Island.html">Island Kitchen</a></li>
+                        <li><a href="../../All kitchen seperate page/Parallel-Kitchen/parallel.html">Parallel
+                                Kitchen</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Kitchen</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Wardrobes</a>
+                    <ul class="submenu">
+                        <li><a href="../../All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding
+                                Wardrobes</a></li>
+                        <li><a href="../../All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged
+                                Wardrobes</a></li>
+                        <li><a href="../../All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in
+                                Wardrobes</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Wardrobes</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Beds</a>
+                    <ul class="submenu">
+                        <li><a href="../Modern-Beds/Modern.html">Modern Beds</a></li>
+                        <li><a href="classical.html">Classical Beds</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Beds</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="../../Accessories/accessories.html" id="menu-text ">Accessories</a></li>
+                <li><a href="../../Our Work/work.html" id="menu-text ">Our Work</a></li>
+                <li><a href="../../About/about.html" id="menu-text ">About Us</a></li>
+                <li><a href="tel:+919315849796" id="menu-text" class="contactBtn">Contact Us</a></li>
+            </ul>
+        </nav>
+
+
+
+
+        <!-- SIDE SLIDE NAV FOR MOBILE/TABLET -->
+        <div id="sideNav">
+            <!-- Top icons -->
+            <!-- Top cross button -->
+            <div class="sideNav-top">
+                <h1>Menu</h1>
+                <div id="sideClose">✕</div> <!-- Close button -->
+            </div>
+
+            <!-- Search input below cross -->
+            <div id="sideSearchWrapper">
+                <input type="text" id="sideSearchInput" placeholder="Search kitchens, designs, services..." />
+                <div id="sideSearchResults"></div>
+            </div>
+
+
+            <!-- Side menu items -->
+            <ul class="side-menu">
+                <li class="dropdown">
+                    <a href="#">Modular Kitchen</a>
+                    <ul class="side-submenu">
+                        <li><a href="../../All kitchen seperate page/Straight Kitchen/straightkitchen.html">Straight
+                                Kitchen</a></li>
+                        <li><a href="../../All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">L-Shaped
+                                Kitchen</a></li>
+                        <li><a href="../../All kitchen seperate page/U-Shape Kitchen/U-shape.html">U-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="../../All kitchen seperate page/C-Shape-Kitchen/C-shape.html">C-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="../../All kitchen seperate page/Island Kitchen/Island.html">Island Kitchen</a></li>
+                        <li><a href="../../All kitchen seperate page/Parallel-Kitchen/parallel.html">Parallel
+                                Kitchen</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Kitchen</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Wardrobes</a>
+                    <ul class="side-submenu">
+                        <li><a href="../../All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding
+                                Wardrobes</a></li>
+                        <li><a href="../../All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged
+                                Wardrobes</a></li>
+                        <li><a href="../../All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in
+                                Wardrobes</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Wardrobes</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Beds</a>
+                    <ul class="side-submenu">
+                        <li><a href="../Modern-Beds/Modern.html">Modern Beds</a></li>
+                        <li><a href="classical.html">Classical Beds</a></li>
+                        <li><a href="../../Custom-Button/custom-btn.html">Custom Beds</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="../../Accessories/accessories.html">Accessories</a></li>
+                <li><a href="../../Our Work/work.html">Our Work</a></li>
+                <li><a href="../../About/about.html">About Us</a></li>
+                <li><a href="tel:+919315849796" id="contactBtn">Contact Us</a></li>
+            </ul>
+
+            <!-- Bottom Book a Consultant -->
+            <button id="side-consultBtn" class="open-consult">
+                Book a Consultation
+            </button>
+
+        </div>
+
+
+    </header>
+
+
+
+
+    <!-- ----------------------------------HERO IMAGE CAROUSEL---------------------------------------------------- -->
+    <!-- ================= KITCHEN HERO ================= -->
+
+    <section class="kitchen-hero">
+
+        <div class="kitchen-hero-overlay">
+            <h1>Classical Beds</h1>
+            <p>Classical bed designs crafted to offer timeless elegance, exceptional comfort, and refined detailing,
+                perfectly suited for creating luxurious and sophisticated bedroom interiors.</p>
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT KITCHEN ================= -->
+
+    <section class="kitchen-about">
+
+        <div class="container">
+
+            <div class="about-grid">
+
+                <div class="about-image">
+                    <img src="../../Assets/Images/Beds/Classical-Beds/bg-Image.jpg" alt="C-Shape Kitchen">
+                </div>
+
+                <div class="about-text">
+
+                    <h2>About Classical Beds</h2>
+
+                    <p>
+                        Classical beds are designed to bring timeless elegance, comfort, and sophistication to
+                        traditional bedrooms. They feature rich craftsmanship, premium materials, and intricate
+                        detailing to create a luxurious and inviting sleeping space.
+                    </p>
+
+                    <p>
+                        At Woodkraft & Solutions, we design classical beds that reflect timeless elegance, superior
+                        comfort, and refined craftsmanship. Crafted with premium materials and intricate detailing, our
+                        beds enhance the charm of your bedroom while creating a luxurious and comfortable sleeping
+                        experience.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= BENEFITS ================= -->
+    <section class="kitchen-benefits">
+
+        <div class="container">
+
+            <h2 class="section-title">Benefits of Classical Beds</h2>
+
+            <div class="benefits-grid">
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <img src="../../Assets/Icons/crown.png" alt="Timeless Elegance">
+                    </div>
+
+                    <h3>Timeless Elegance</h3>
+                    <p>Intricate detailing and rich designs create a timeless look that adds luxury and sophistication to your bedroom.</p>
+
+                </div>
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <img src="../../Assets/Icons/repair-tools.png" alt="Premium Craftsmanship">
+                    </div>
+
+                    <h3>Premium Craftsmanship</h3>
+                    <p>Carefully crafted with attention to detail, classical beds showcase superior workmanship and refined artistry.</p>
+
+                </div>
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <img src="../../Assets/Icons/wood.png" alt="Strong Durability">
+                    </div>
+
+                    <h3>Strong Durability</h3>
+                    <p>Constructed using solid wood and high-quality materials, ensuring long-term strength and stability.</p>
+
+                </div>
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <img src="../../Assets/Icons/bed.png" alt="Luxurious Comfort">
+                    </div>
+
+                    <h3>Luxurious Comfort</h3>
+                    <p>Designed to provide a relaxing sleep experience while enhancing the richness and elegance of your bedroom.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GALLERY ================= -->
+
+    <section class="kitchen-gallery">
+
+        <div class="container">
+
+            <h2 class="section-title">Classical Bed Gallery</h2>
+
+            <div class="gallery-grid">
+
+                <img src="../../Assets/Images/Beds/Classical-Beds/Image-gallery-classical-beds 1.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Beds/Classical-Beds/Image-gallery-classical-beds 2.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Beds/Classical-Beds/Image-gallery-classical-beds 3.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Beds/Classical-Beds/Image-gallery-classical-beds 4.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Beds/Classical-Beds/Image-gallery-classical-beds 5.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Beds/Classical-Beds/Image-gallery-classical-beds 6.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Beds/Classical-Beds/Image-gallery-classical-beds 7.jpg"
+                    alt="Woodkraft & Solutions">
+                <img src="../../Assets/Images/Beds/Classical-Beds/Image-gallery-classical-beds 8.jpg"
+                    alt="Woodkraft & Solutions">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MATERIALS ================= -->
+    <section class="expertise-showcase">
+
+        <div class="expertise-left">
+            <h2>Classical Bed<br>Components</h2>
+            <p>Explore classic bed components and premium materials crafted for elegance, durability, and timeless comfort.</p>
+
+            <div class="expertise-toggle">
+                <button class="toggle-btn active" data-type="units">Units</button>
+                <button class="toggle-btn" data-type="materials">Materials</button>
+            </div>
+
+            <!-- MOVE ARROWS HERE -->
+            <div class="left-side-arrows">
+                <button class="scroll-arrow left-arrow">&#10094;</button>
+                <button class="scroll-arrow right-arrow">&#10095;</button>
+            </div>
+        </div>
+
+        <div class="expertise-right">
+            <div class="slider-viewport">
+                <div class="slider-track" id="expertiseTrack">
+                    <!-- JS will insert cards -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="kitchen-cta">
+
+        <h2>Need a Custom Classical Beds?</h2>
+
+        <p>Get a free consultation with our Beds design experts.</p>
+
+        <button class="cta-btn"><a href="../../Custom-Button/custom-btn.html">Book Free Consultation</a></button>
+
+    </section>
+
+
+    <!-- --------------------------FIND STORE SECTION------------------------------ -->
+    <section class="find-store-section">
+        <!-- <div class="find-store-bg"></div> -->
+        <div class="find-store-bg">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2919.1872933422196!2d77.31739037482633!3d30.176221274857454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390efb79c33a7e57%3A0x18efccb45751cca8!2sWoodkraft%20%26%20Solutions!5e1!3m2!1sen!2sin!4v1773146236965!5m2!1sen!2sin"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+        <div class="find-store-overlay"></div>
+        <div class="find-store-content">
+            <div class="find-store-texts">
+                <h1>Visit Our Store</h1>
+                <p>Visit us, We'd love to see you in our store</p>
+                <div class="find-store-btns">
+                    <a href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3173904,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D"
+                        class="find-btn active" target="_blank">Find a Store</a>
+                    <button class="open-consult find-btn transparent">
+                        Book Consultation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- FAQ SECTION START -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="faq-heading">Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What are classical beds?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Classical beds are elegant and timeless bed designs that feature intricate detailing,
+                    rich craftsmanship, and premium materials. They are designed to enhance traditional
+                    bedroom interiors with a luxurious and sophisticated look.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What materials are used in classical beds?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Classical beds are typically crafted using solid wood, high-quality plywood,
+                    veneers, decorative laminates, and upholstered fabrics, ensuring durability,
+                    strength, and a rich traditional finish.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Do classical beds come with storage options?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, classical beds can include storage options such as box storage or hydraulic
+                    storage, while maintaining their traditional design and elegant appearance.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can classical beds be customized?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, classical beds can be customized based on size, wood type, finish,
+                    storage requirements, and design detailing to match your bedroom style perfectly.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What are the advantages of classical beds?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Classical beds offer timeless elegance, strong durability, detailed craftsmanship,
+                    and a luxurious appearance, making them ideal for creating sophisticated
+                    and traditional bedroom interiors.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Are classical beds suitable for modern homes?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, classical beds can complement modern homes by adding a touch of elegance
+                    and contrast, blending traditional charm with contemporary interior styles.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How long does it take to install a classical bed?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Installation time depends on the level of customization and detailing,
+                    but most classical beds are delivered and installed within a few days
+                    after completion.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Do you provide classical bed designs?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes, Woodkraft & Solutions offers customized classical bed designs with
+                    premium materials, intricate detailing, and expert craftsmanship to create
+                    luxurious and elegant bedroom spaces.
+                </div>
+            </div>
+
+            <div class="faq-contact-line">
+                Didn't find the answer you were looking for?
+                <a href="tel:+919315849796" id="contactBtn">Contact Us</a>
+            </div>
+
+        </div>
+    </section>
+    <!-- FAQ SECTION END -->
+
+
+
+
+    <!-- FOOTER START -->
+    <footer class="main-footer">
+
+        <div class="footer-top">
+
+            <!-- Logo + About -->
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    <a href="../../index.html" class="footer-logo-link">
+                        <img src="../../Assets/Images/Logo/main logo .png" alt="Woodkraft Logo">
+                        <h1>Woodkraft & Solutions</h1>
+                    </a>
+                </div>
+
+                <p class="footer-description">
+                    We design and deliver premium modular kitchens, wardrobes, and interior solutions crafted for modern
+                    living.
+                </p>
+
+                <div class="social-section">
+                    <h4 class="social-heading">Connect With Us</h4>
+
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/woodkraftandsolutions/">
+                            <img src="../../Assets/Icons/Instagram.png" alt="Instagram">
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61586178510802">
+                            <img src="../../Assets/Icons/Facebook.png" alt="Facebook">
+                        </a>
+                        <!-- <a href="#">
+                            <img src="../../Assets/Icons/location.png" alt="Location">
+                        </a> -->
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Links -->
+            <div class="footer-links">
+
+                <div class="footer-column">
+                    <h4>Modular Kitchen</h4>
+                    <a href="../../All kitchen seperate page/Straight Kitchen/straightkitchen.html">Straight Kitchen</a>
+                    <a href="../../All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">L-Shape Kitchen</a>
+                    <a href="../../All kitchen seperate page/U-Shape Kitchen/U-shape.html">U-Shape Kitchen</a>
+                    <a href="../../All kitchen seperate page/C-Shape-Kitchen/C-shape.html">C-Shape Kitchen</a>
+                    <a href="../../All kitchen seperate page/Island Kitchen/Island.html">Island</a>
+                    <a href="../../All kitchen seperate page/Parallel-Kitchen/parallel.html">Parallel</a>
+                    <a href="../../Custom-Button/custom-btn.html">Custom Kitchen</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Wardrobes</h4>
+                    <a href="../../All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding Wardrobes</a>
+                    <a href="../../All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged Wardrobes</a>
+                    <a href="../../All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in Wardrobes</a>
+                    <a href="../../Custom-Button/custom-btn.html">Custom Wardrobes</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Beds</h4>
+                    <a href="../Modern-Beds/Modern.html">Modern Beds</a>
+                    <a href="classical.html">Classical Beds</a>
+                    <a href="../../Custom-Button/custom-btn.html">Custom Beds</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Accessories</h4>
+                    <a href="../../Accessories/accessories.html">Accessories</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Our Work</h4>
+                    <a href="../../Our Work/work.html">Our Work</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <a href="../../About/about.html">About Us</a>
+                    <a href="tel:+919315849796" id="contactBtn">Contact Us</a>
+                    <a
+                        href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3173904,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D">Find
+                        a Store</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Footer -->
+        <div class="footer-bottom">
+            <p>© 2026 Woodkraft & Solutions. All rights reserved.</p>
+            <div class="footer-policy">
+                <a href="../../Privacy Policy/privacy.html">Privacy Policy</a>
+                <a href="../../Term and Services/term.html">Terms of Service</a>
+            </div>
+        </div>
+
+    </footer>
+    <!-- FOOTER END -->
+
+
+
+    <script src="classical.js"></script>
+</body>
+
+</html>

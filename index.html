@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium modular kitchens and interior solutions.">
+    <meta name="author" content="Woodkraft & Solutions">
+    <title>Woodkraft & Solutions</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <!--------------- FAVICON ------------------>
+    <link rel="icon" type="image/png" href="Assets/Favicon/logo.png">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Archivo:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poiret+One&display=swap"
+        rel="stylesheet">
+    <!-- GOOGLE FONTS -->
+</head>
+
+<body>
+
+
+    <!-- CONSULT MODAL -->
+    <div id="consultModal">
+
+        <div class="consult-box">
+
+            <!-- LEFT SIDE IMAGE -->
+            <div class="consult-left">
+                <img src="Assets/Images/Others/BooknowImage.png" alt="Consultation">
+            </div>
+
+            <!-- RIGHT SIDE FORM -->
+            <div class="consult-right">
+
+                <span id="consultClose">✕</span>
+
+                <h2>Book Your Free Consultation</h2>
+
+                <form action="https://formspree.io/f/mvzbdlnl" method="POST" class="consult-form-grid">
+
+                    <!-- FULL NAME -->
+                    <input type="text" name="name" placeholder="Full Name" required>
+
+                    <!-- PHONE WITH +91 PREFIX -->
+                    <div class="phone-wrapper">
+                        <span class="country-code">
+                            🇮🇳 +91
+                        </span>
+                        <input type="tel" name="phone" maxlength="10" placeholder="Mobile Number" required>
+                    </div>
+
+                    <!-- PINCODE -->
+                    <input type="text" name="pincode" maxlength="6" placeholder="Pincode" required>
+
+                    <!-- EMAIL -->
+                    <input type="email" name="email" pattern="[a-z0-9._%+-]+@gmail\.com" placeholder="Email Address"
+                        required>
+
+                    <!-- WHATSAPP CHECKBOX -->
+                    <label class="whatsapp-consult">
+                        <input type="checkbox" name="whatsapp" checked>
+                        Yes, I would like to receive important updates and notifications on WhatsApp
+                    </label>
+
+                    <!-- DISCLAIMER -->
+                    <p class="consult-disclaimer">
+                        By proceeding, you are authorizing Woodkraft & Solutions and its suggested contractors
+                        to get in touch with you through calls, SMS, or e-mail.
+                    </p>
+
+                    <!-- SUBMIT BUTTON -->
+                    <button type="submit" class="consult-submit-btn">
+                        Submit
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="formNotification"></div>
+
+    <header>
+        <div id="navbar">
+            <div id="logo">
+                <a href="index.html" id="logo-link" style="display: flex; align-items: center; text-decoration: none;">
+                    <img src="Assets/Images/Logo/main logo .png" alt="Woodkraft Logo">
+                    <h1>Woodkraft & Solutions</h1>
+                </a>
+            </div>
+
+            <div id="prt-2">
+
+                <!-- LOCTION ICON -->
+                <div id="location-icon">
+                    <a href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3199653,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank">
+                        <img src="Assets/Icons/location.png" alt="Location">
+                    </a>
+                </div>
+
+
+                <!-- SEARCH ICON -->
+                <div id="search-icon">
+                    <img src="Assets/Icons/search icon.png" alt="Search">
+                </div>
+
+                <!-- BOOK A CONSULTANT BUTTON -->
+                <button id="consultBtn">
+                    Book a Consultation
+                </button>
+
+
+                <!-- HAMBURGER MENU -->
+                <div id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <!-- SEARCH OVERLAY -->
+                <div id="searchOverlay">
+                    <div class="search-overlay-content">
+                        <input type="text" id="searchInput" placeholder="Search kitchens, designs, services..." />
+                        <div id="searchResults"></div>
+                        <div id="searchClose">✕</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECOND NAVIGATION BAR -->
+        <nav id="navbar-2">
+            <ul class="menu">
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Modular Kitchen</a>
+                    <ul class="submenu">
+                        <li><a href="All kitchen seperate page/Straight Kitchen/straightkitchen.html">Straight
+                                Kitchen</a></li>
+                        <li><a href="All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">L-Shaped
+                                Kitchen</a></li>
+                        <li><a href="All kitchen seperate page/U-Shape Kitchen/U-shape.html">U-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="All kitchen seperate page/C-Shape-Kitchen/C-shape.html">C-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="All kitchen seperate page/Island Kitchen/Island.html">Island Kitchen</a></li>
+                        <li><a href="All kitchen seperate page/Parallel-Kitchen/parallel.html">Parallel Kitchen</a>
+                        </li>
+                        <li><a href="Custom-Button/custom-btn.html">Custom Kitchen</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Wardrobes</a>
+                    <ul class="submenu">
+                        <li><a href="All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding
+                                Wardrobes</a>
+                        </li>
+                        <li><a href="All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged Wardrobes</a>
+                        </li>
+                        <li><a href="All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in
+                                Wardrobes</a>
+                        </li>
+                        <li><a href="Custom-Button/custom-btn.html">Custom Wardrobes</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" id="menu-text ">Beds</a>
+                    <ul class="submenu">
+                        <li><a href="All Beds seperate page/Modern-Beds/Modern.html">Modern Beds</a></li>
+                        <li><a href="All Beds seperate page/Classical-Beds/classical.html">Classical Beds</a></li>
+                        <li><a href="Custom-Button/custom-btn.html">Custom Beds</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="Accessories/accessories.html" id="menu-text ">Accessories</a></li>
+                <li><a href="Our Work/work.html" id="menu-text ">Our Work</a></li>
+                <li><a href="About/about.html" id="menu-text ">About Us</a></li>
+                <li><a href="tel:+919315849796" id="menu-text" class="contactBtn">Contact Us</a></li>
+            </ul>
+        </nav>
+
+
+
+
+        <!-- SIDE SLIDE NAV FOR MOBILE/TABLET -->
+        <div id="sideNav">
+            <!-- Top icons -->
+            <!-- Top cross button -->
+            <div class="sideNav-top">
+                <h1>Menu</h1>
+                <div id="sideClose">✕</div> <!-- Close button -->
+            </div>
+
+            <!-- Search input below cross -->
+            <div id="sideSearchWrapper">
+                <input type="text" id="sideSearchInput" placeholder="Search kitchens, designs, services..." />
+                <div id="sideSearchResults"></div>
+            </div>
+
+
+            <!-- Side menu items -->
+            <ul class="side-menu">
+                <li class="dropdown">
+                    <a href="#">Modular Kitchen</a>
+                    <ul class="side-submenu">
+                        <li><a href="All kitchen seperate page/Straight Kitchen/straightkitchen.html">Straight
+                                Kitchen</a></li>
+                        <li><a href="All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">L-Shaped
+                                Kitchen</a></li>
+                        <li><a href="All kitchen seperate page/U-Shape Kitchen/U-shape.html">U-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="All kitchen seperate page/C-Shape-Kitchen/C-shape.html">C-Shaped Kitchen</a>
+                        </li>
+                        <li><a href="All kitchen seperate page/Island Kitchen/Island.html">Island Kitchen</a></li>
+                        <li><a href="All kitchen seperate page/Parallel-Kitchen/parallel.html">Parallel Kitchen</a>
+                        </li>
+                        <li><a href="Custom-Button/custom-btn.html">Custom Kitchen</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Wardrobes</a>
+                    <ul class="side-submenu">
+                        <li><a href="All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding
+                                Wardrobes</a>
+                        </li>
+                        <li><a href="All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged Wardrobes</a>
+                        </li>
+                        <li><a href="All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in
+                                Wardrobes</a>
+                        </li>
+                        <li><a href="Custom-Button/custom-btn.html">Custom Wardrobes</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Beds</a>
+                    <ul class="side-submenu">
+                        <li><a href="All Beds seperate page/Modern-Beds/Modern.html">Modern Beds</a></li>
+                        <li><a href="All Beds seperate page/Classical-Beds/classical.html">Classical Beds</a></li>
+                        <li><a href="Custom-Button/custom-btn.html">Custom Beds</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="Accessories/accessories.html">Accessories</a></li>
+                <li><a href="Our Work/work.html">Our Work</a></li>
+                <li><a href="About/about.html">About Us</a></li>
+                <li><a href="tel:+919315849796" id="contactBtn">Contact Us</a></li>
+            </ul>
+
+            <!-- Bottom Book a Consultant -->
+            <button id="side-consultBtn" class="open-consult">
+                Book a Consultation
+            </button>
+
+        </div>
+
+
+    </header>
+
+        <!-- ================= HERO SECTION CROUSEAL ================= -->
+        <section class="hero">
+            <div class="slider">
+
+                <div class="slides">
+
+                    <!-- SLIDE 1 -->
+                    <div class="slide active">
+                        <img src="Assets/Images/Kitchens/acrylickitchen.png" alt="Acrylic Kitchen">
+
+                        <div class="overlay-slide"></div>
+
+                        <div class="hero-content">
+                            <h1>Modern Modular Kitchens</h1>
+
+                            <p>
+                                Smartly designed modular kitchens that combine
+                                functionality with luxury.
+                            </p>
+
+                            <ul>
+                                <li>Premium Acrylic Finish</li>
+                                <li>Soft Close Cabinets</li>
+                                <li>Space Saving Storage</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- SLIDE 2 -->
+                    <div class="slide">
+                        <img src="Assets/Images/Wardrobes/wardrobes.avif" alt="Wardrobes">
+
+                        <div class="overlay-slide"></div>
+
+                        <div class="hero-content">
+                            <h1>Stylish Wardrobes</h1>
+
+                            <p>
+                                Custom wardrobes designed to maximize storage
+                                while maintaining elegant aesthetics.
+                            </p>
+
+                            <ul>
+                                <li>Sliding Door Wardrobes</li>
+                                <li>Walk-in Wardrobe Options</li>
+                                <li>Custom Interior Layout</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- SLIDE 3 -->
+                    <div class="slide">
+                        <img src="Assets/Images/Beds/Bed.avif" alt="Bedroom Interior">
+
+                        <div class="overlay-slide"></div>
+
+                        <div class="hero-content">
+                            <h1>Luxury Bedroom Interiors</h1>
+
+                            <p>
+                                Beautiful bedroom designs that create comfort,
+                                style and relaxation.
+                            </p>
+
+                            <ul>
+                                <li>Custom Bed Designs</li>
+                                <li>Premium Material Finishes</li>
+                                <li>Elegant Lighting Concepts</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- ARROWS -->
+                <button class="arrow left">&#10094;</button>
+                <button class="arrow right">&#10095;</button>
+
+            </div>
+
+
+            <!-- HERO FORM -->
+            <div class="hero-form">
+
+                <p class="form-title">
+                    Enter your details to begin your curated design journey.
+                </p>
+
+                <form id="heroForm" action="https://formspree.io/f/mvzbdlnl" method="POST">
+
+                    <input type="text" name="name" placeholder="Full Name" required>
+
+                    <input type="tel" name="phone" id="heroPhone" maxlength="10" pattern="[6-9]{1}[0-9]{9}"
+                        placeholder="Mobile Number" inputmode="numeric" required>
+
+
+                    <input type="email" name="email" placeholder="Email Address" required>
+
+                    <input type="text" name="pincode" maxlength="6" placeholder="Pincode" required>
+
+                    <span class="error-msg" id="heroPhoneError"></span>
+                    <button type="submit">Submit</button>
+
+                </form>
+
+            </div>
+
+        </section>
+        <!-- ================= HERO SECTION CROUSEAL ================= -->
+
+
+
+        <!-- ================= ABOUT ACCODINGO SECTION (THIRD SECTION) ================= -->
+        <section class="legacy-section">
+
+            <div class="legacy-container">
+
+                <!-- LEFT CONTENT -->
+                <div class="legacy-left">
+                    <h2>
+                        Smart interior solutions crafted for modern living.
+                    </h2>
+
+                    <p>
+                        At Woodkraft & Solutions, we craft sophisticated modular kitchens and interiors designed for
+                        modern
+                        lifestyles. Every detail is thoughtfully executed to deliver elegance, durability, and seamless
+                        functionality.
+                    </p>
+                </div>
+
+
+                <!-- RIGHT ACCORDION -->
+                <div class="legacy-right">
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span>Custom Designed Spaces</span>
+                            <span class="icon">+</span>
+                        </div>
+
+                        <div class="accordion-content">
+                            <p>We create personalized modular kitchens, wardrobes, and interiors tailored to your space,
+                                needs, and lifestyle.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span>Wide Range of Finishes</span>
+                            <span class="icon">+</span>
+                        </div>
+
+                        <div class="accordion-content">
+                            <p>Explore a variety of premium finishes including laminates, acrylic, PU, and more to match
+                                your style.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span>Smart Storage Solutions</span>
+                            <span class="icon">+</span>
+                        </div>
+
+                        <div class="accordion-content">
+                            <p>Our designs include modern accessories and space-saving solutions for better organization
+                                and
+                                functionality./p>
+                        </div>
+                    </div>
+
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span>Quality & Durability</span>
+                            <span class="icon">+</span>
+                        </div>
+
+                        <div class="accordion-content">
+                            <p>We use high-quality materials and fittings to ensure long-lasting performance and
+                                reliability.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span>End-to-End Execution</span>
+                            <span class="icon">+</span>
+                        </div>
+
+                        <div class="accordion-content">
+                            <p>From planning and design to installation, our team handles everything for a smooth and
+                                hassle-free experience.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- ================= ABOUT ACCODINGO SECTION (THIRD SECTION) ================= -->
+
+
+
+        <!-- ================= MODULAR KITCHEN GRID SECTION (FOURTH SECTION) ================= -->
+        <div class="parent">
+
+            <div class="div1 card">
+                <img src="Assets/Images/Kitchens/Straight-Kitchen/Straight.jpg" alt="">
+                <div class="overlay">
+                    <div class="overlay-content-big">
+
+                        <h3>Straight Kitchen</h3>
+                        <p>Modern modular design with premium finish.</p>
+                        <button class="overlay-button"><a
+                                href="All kitchen seperate page/Straight Kitchen/straightkitchen.html">Learn
+                                More</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="div8 text-box">
+                <h2>Explore Modular Kitchen Designs</h2>
+                <p>
+                    Discover premium finishes, modern layouts, and smart storage solutions
+                    designed to elevate your cooking space.
+                </p>
+            </div>
+
+            <div class="div2 card">
+                <img src="Assets/Images/Kitchens/L-shape-Kitchen/L-Shape.jpeg" alt="">
+                <div class="overlay">
+                    <div class="overlay-content-small">
+
+                        <h3>L-Shape Kitchen</h3>
+                        <p>Elegant storage with sliding doors.</p>
+                        <button class="overlay-button"><a
+                                href="All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">Learn
+                                More</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="div3 card">
+                <img src="Assets/Images/Kitchens/U-Shape-Kitchen/U-Shape.jpeg" alt="">
+                <div class="overlay">
+                    <div class="overlay-content-small">
+
+                        <h3>U-Shape Kitchen</h3>
+                        <p>Clean and minimalistic home design.</p>
+                        <button class="overlay-button"><a
+                                href="All kitchen seperate page/U-Shape Kitchen/U-shape.html">Learn More</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="div7 card">
+                <img src="Assets/Images/Kitchens/C-Shape-Kitchen/C-Shape.jpg" alt="">
+                <div class="overlay">
+                    <div class="overlay-content-small">
+
+                        <h3>C-Shape Kitchen</h3>
+                        <p>Stylish living spaces.</p>
+                        <button class="overlay-button"><a
+                                href="All kitchen seperate page/C-Shape-Kitchen/C-shape.html">Learn More</a></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="div4 card">
+                <img src="Assets/Images/Kitchens/Island-Kitchen/Island.jpg" alt="">
+                <div class="overlay">
+                    <div class="overlay-content-small">
+
+                        <h3>Island Kitchen</h3>
+                        <p>Smart storage solutions.</p>
+                        <button class="overlay-button"><a
+                                href="All kitchen seperate page/Island Kitchen/Island.html">Learn
+                                More</a></button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="div6 card custom-item">
+                <img src="Assets/Images/Kitchens/Parallel-Kitchen/Parallel.jpg" alt="">
+                <div class="overlay">
+                    <div class="overlay-content-small">
+
+                        <h3>Parallel Kitchen</h3>
+                        <p>Perfect for modern homes.</p>
+                        <button class="overlay-button"><a
+                                href="All kitchen seperate page/Parallel-Kitchen/parallel.html">Learn More</a></button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="div5 card">
+                <div class="custom-box">
+                    <h3>Custom Design</h3>
+                    <p>Premium wooden textures.</p>
+                    <button class="overlay-button"><a href="Custom-Button/custom-btn.html">Customise Your
+                            Design</a></button>
+                </div>
+            </div>
+
+        </div>
+        <!-- ================= MODULAR KITCHEN GRID SECTION (FOURTH SECTION) ================= -->
+
+
+
+        <!-- ================= VISUALIZE (ORER PROCESSING) SECTION (FIFTH SECTION) ================= -->
+        <section class="visualise-section">
+            <picture>
+                <source media="(min-width:768px)"
+                    srcset="Assets/Images/Order-process-section/visualise-bg-desktop.avif">
+                <img class="visualise-steps-bg" src="Assets/Images/Order-process-section/visualise-bg-desktop.avif"
+                    alt="image">
+            </picture>
+
+            <div class="visualise-steps-container">
+
+                <div class="visualise-steps">
+                    <h2 class="visualise-title">Our Order Process</h2>
+                    <p class="visualise-subtitle">From consultation to installation, we follow a simple step-by-step
+                        process to deliver your perfect modular kitchen.</p>
+
+                    <div class="visualise-steps-wrapper">
+
+                        <div class="visualise-step-card">
+
+                            <h3>01.</h3>
+                            <h4>Inquiry & Consultation</h4>
+                            <p>Share your requirements with us and our experts will guide you with the best design ideas
+                                for your space.</p>
+                        </div>
+
+                        <div class="visualise-step-card">
+
+                            <h3>02.</h3>
+                            <h4>Site Visit & Measurement</h4>
+                            <p>Our team visits your location to understand the layout and take accurate measurements.
+                            </p>
+                        </div>
+
+                        <div class="visualise-step-card">
+
+                            <h3>03.</h3>
+                            <h4>Design & Quotation</h4>
+                            <p>We create a customized kitchen design and provide a detailed quotation for your approval.
+                            </p>
+                        </div>
+
+                        <div class="visualise-step-card">
+
+                            <h3>04.</h3>
+                            <h4>Manufacturing Process</h4>
+                            <p>Your kitchen is crafted using premium materials and precision.</p>
+                        </div>
+
+                        <div class="visualise-step-card">
+
+                            <h3>05.</h3>
+                            <h4>Delivery & Installation</h4>
+                            <p>Our team delivers and installs your kitchen with complete finishing and attention to
+                                detail.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- ================= VISUALIZE (ORER PROCESSING) SECTION (FIFTH SECTION) ================= -->
+
+
+
+        <!-- ================= MATERIALS ================= -->
+        <section class="expertise-showcase">
+
+            <div class="expertise-left">
+                <h2>Modular<br>Expertise</h2>
+                <p>Customised storage solutions. We'll help design it just the way you need it.</p>
+
+                <div class="expertise-toggle">
+                    <button class="toggle-btn active" data-type="units">Units</button>
+                    <button class="toggle-btn" data-type="materials">Materials</button>
+                </div>
+
+                <!-- MOVE ARROWS HERE -->
+                <div class="left-side-arrows">
+                    <button class="scroll-arrow left-arrow">&#10094;</button>
+                    <button class="scroll-arrow right-arrow">&#10095;</button>
+                </div>
+            </div>
+
+            <div class="expertise-right">
+                <div class="slider-viewport">
+                    <div class="slider-track" id="expertiseTrack">
+                        <!-- JS will insert cards -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ================= MATERIALS ================= -->
+
+
+        <!-- ================= why-choose-us ================= -->
+        <section class="why-choose-us">
+
+            <div class="why-container">
+
+                <h2 class="why-heading">Why Choose Woodkraft & Solutions</h2>
+
+                <p class="why-subtitle">
+                    We combine modern design, quality craftsmanship, and personalized service
+                    to create kitchens that are both beautiful and functional.
+                </p>
+
+                <!-- FEATURES -->
+                <div class="why-grid">
+
+                    <div class="why-card">
+                        <img src="Assets/Icons/Premium Materail.png" alt="Woodkraft & Solutions">
+                        <h3>Premium Materials</h3>
+                        <p>High quality plywood, laminates and hardware for durability.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <img src="Assets/Icons/customdesign.png" alt="Woodkraft & Solutions">
+                        <h3>Custom Design</h3>
+                        <p>Kitchens designed according to your space and lifestyle.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <img src="Assets/Icons/Expert Installation.png" alt="Woodkraft & Solutions">
+                        <h3>Expert Installation</h3>
+                        <p>Professional installation with perfect finishing.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <img src="Assets/Icons/Realiable Warrenty.png" alt="Woodkraft & Solutions">
+                        <h3>Reliable Warranty</h3>
+                        <p>Reliable support and long-term warranty coverage.</p>
+                    </div>
+
+                </div>
+
+                <!-- STATS -->
+                <div class="why-stats">
+
+                    <div class="stat-box">
+                        <h3 class="counter" data-target="500">0</h3>
+                        <p>Kitchens Installed</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h3 class="counter" data-target="10">0</h3>
+                        <p>Years Experience</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h3 class="counter" data-target="100">0</h3>
+                        <p>Custom Design</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h3 class="counter" data-target="5">0</h3>
+                        <p>Year Warranty</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+        <!-- ================= why-choose-us ================= -->
+
+
+
+        <!-- --------------------------FIND STORE SECTION------------------------------ -->
+        <section class="find-store-section">
+            <!-- <div class="find-store-bg"></div> -->
+            <div class="find-store-bg">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2919.1872933422196!2d77.31739037482633!3d30.176221274857454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390efb79c33a7e57%3A0x18efccb45751cca8!2sWoodkraft%20%26%20Solutions!5e1!3m2!1sen!2sin!4v1773146236965!5m2!1sen!2sin"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="find-store-overlay"></div>
+            <div class="find-store-content">
+                <div class="find-store-texts">
+                    <h1>Visit Our Store</h1>
+                    <p>Visit us, We'd love to see you in our store</p>
+                    <div class="find-store-btns">
+                        <a href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3173904,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D"
+                            class="find-btn active" target="_blank">Find a Store</a>
+
+                        <button class="open-consult find-btn transparent">
+                            Book Consultation
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FAQ SECTION START -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="faq-heading">Frequently Asked Questions</h2>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What services does Woodkraft & Solutions provide?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Woodkraft & Solutions specializes in modular kitchens, wardrobes, beds,
+                        shoe units, and customized furniture designed to enhance modern homes
+                        with functionality and style.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you provide customized furniture designs?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, we provide fully customized designs based on your space,
+                        storage needs, and preferred style to create furniture that
+                        perfectly fits your home.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What materials do you use for modular kitchens and furniture?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        We use premium quality materials such as plywood, laminates,
+                        acrylic finishes, and durable hardware to ensure long-lasting
+                        performance and modern aesthetics.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How long does it take to complete a modular kitchen project?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        The project timeline depends on the design and materials,
+                        but most modular kitchen installations are completed within
+                        2–4 weeks after finalizing the design.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you offer installation services?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, our professional team provides complete installation
+                        services to ensure perfect fitting, finishing, and durability
+                        for every project.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you provide warranty on your products?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, we provide a reliable warranty on our modular kitchens
+                        and furniture to ensure customer satisfaction and long-term
+                        support.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Can I choose my own design and finish?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutely. You can choose from a wide range of colors,
+                        finishes, materials, and layouts to create a design that
+                        matches your taste and interior style.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you provide a site visit or consultation?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, we provide consultation and site visits to understand
+                        your requirements and suggest the best design solutions
+                        for your space.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Why should I choose Woodkraft & Solutions?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Woodkraft & Solutions combines modern design, quality
+                        craftsmanship, premium materials, and professional
+                        installation to deliver beautiful and functional
+                        interiors for every home.
+                    </div>
+                </div>
+
+                <div class="faq-contact-line">
+                    Didn't find the answer you were looking for?
+                    <a href="tel:+919315849796" id="contactBtn">Contact Us</a>
+                </div>
+
+            </div>
+        </section>
+        <!-- FAQ SECTION END -->
+
+
+        <!-- FOOTER START -->
+        <footer class="main-footer">
+
+            <div class="footer-top">
+
+                <!-- Logo + About -->
+                <div class="footer-brand">
+
+                    <div class="footer-logo">
+                        <a href="index.html" class="footer-logo-link">
+                            <img src="Assets/Images/Logo/main logo .png" alt="Woodkraft Logo">
+                            <h1>Woodkraft & Solutions</h1>
+                        </a>
+                    </div>
+
+                    <p class="footer-description">
+                        We design and deliver premium modular kitchens, wardrobes, and interior solutions crafted for
+                        modern
+                        living.
+                    </p>
+
+                    <div class="social-section">
+                        <h4 class="social-heading">Connect With Us</h4>
+
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/woodkraftandsolutions/">
+                                <img src="Assets/Icons/Instagram.png" alt="Instagram">
+                            </a>
+                            <a href="https://www.facebook.com/profile.php?id=61586178510802">
+                                <img src="Assets/Icons/Facebook.png" alt="Facebook">
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Footer Links -->
+                <div class="footer-links">
+
+                    <div class="footer-column">
+                        <h4>Modular Kitchen</h4>
+                        <a href="All kitchen seperate page/Straight Kitchen/straightkitchen.html">Straight Kitchen</a>
+                        <a href="All kitchen seperate page/L-shape Kitchen/L-shape Kitchen.html">L-Shape Kitchen</a>
+                        <a href="All kitchen seperate page/U-Shape Kitchen/U-shape.html">U-Shape Kitchen</a>
+                        <a href="All kitchen seperate page/C-Shape-Kitchen/C-shape.html">C-Shape Kitchen</a>
+                        <a href="All kitchen seperate page/Island Kitchen/Island.html">Island Kitchen</a>
+                        <a href="All kitchen seperate page/Parallel-Kitchen/parallel.html">Parallel Kitchen</a>
+                        <a href="Custom-Button/custom-btn.html">Custom Kitchen</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Wardrobes</h4>
+                        <a href="All Wardrobes seperate page/Sliding Wardrobes/sliding.html">Sliding Wardrobes</a>
+                        <a href="All Wardrobes seperate page/Hinged Wardrobes/Hinged.html">Hinged Wardrobes</a>
+                        <a href="All Wardrobes seperate page/Walk-in Wardrobes/walk-in.html">Walk-in Wardrobes</a>
+                        <a href="Custom-Button/custom-btn.html">Custom Wardrobes</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Beds</h4>
+                        <a href="All Beds seperate page/Modern-Beds/Modern.html">Modern Beds</a>
+                        <a href="All Beds seperate page/Classical-Beds/classical.html">Classical Beds</a>
+                        <a href="Custom-Button/custom-btn.html">Custom Beds</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Accessories</h4>
+                        <a href="Accessories/accessories.html">Accessories</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Our Work</h4>
+                        <a href="Our Work/work.html">Our Work</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="About/about.html">About Us</a>
+                        <a href="tel:+919315849796" id="contactBtn">Contact Us</a>
+                        <a
+                            href="https://www.google.com/maps/place/Woodkraft+%26+Solutions/@30.1762213,77.3173904,670m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390efb79c33a7e57:0x18efccb45751cca8!8m2!3d30.1762213!4d77.3199653!16s%2Fg%2F11z1zq1c4m?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D">Find
+                            a Store</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="footer-bottom">
+                <p>© 2026 Woodkraft & Solutions. All rights reserved.</p>
+                <div class="footer-policy">
+                    <a href="Privacy Policy/privacy.html">Privacy Policy</a>
+                    <a href="Term and Services/term.html">Terms of Service</a>
+                </div>
+            </div>
+
+        </footer>
+        <!-- FOOTER END -->
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
